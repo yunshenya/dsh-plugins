@@ -1,0 +1,48 @@
+{
+  "name": "dsh-layout-picker",
+  "version": "1.0.0",
+  "description": "An in-app visual picker for DSH: the agent offers layout previews, the human ticks them, the agent gets the answer.",
+  "author": "yunshen",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/yunshenya/dsh-plugins/tree/main/layout-picker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunshenya/dsh-plugins.git",
+    "directory": "layout-picker"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "layout",
+    "picker",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "previews/*.jpg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

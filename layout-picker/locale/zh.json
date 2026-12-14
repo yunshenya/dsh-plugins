@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "布局选择器",
+    "description": "在应用内弹出带缩略图的选项面板，勾选后把结果作为工具返回值交给智能体。",
+    "detail": "docs/DETAIL.md"
+  }
+}

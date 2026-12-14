@@ -1,0 +1,5 @@
+- insert:
+    - id: layout-picker
+      name: 'dsh-layout-picker'
+      config:
+        waitMs: 1200000

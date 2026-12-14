@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Layout picker",
+    "description": "Shows visual options in an in-app overlay so the human can tick the one they want; the agent receives the choice as a tool result.",
+    "detail": "docs/DETAIL.md"
+  }
+}
